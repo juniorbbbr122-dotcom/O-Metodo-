@@ -1,0 +1,8 @@
+{
+  "name": "O Método - Mindset da Corrida",
+  "description": "Preparação neurocognitiva, rituais e trunfos mentais para atletas de corrida (800m a 42k).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
